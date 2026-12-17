@@ -1,4 +1,4 @@
-<img aling="right" width="300" height="300" alt="coding" src="https://github.com/user-attachments/assets/0677c08d-18e5-400e-8b61-d654bff23c8f" />
+<img align="right" src="https://user-images.githubusercontent.com/74038190/212284145-bf2c01a8-c448-4f1a-b911-996024c84606.gif" alt="Building stuff" width="220" />
 
 ### Hello
 
