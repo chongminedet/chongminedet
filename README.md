@@ -21,4 +21,4 @@ penetration tester / ethical hacker / SOC & security analyst / threat intelligen
 
 <br clear="right" />
 
-![Chongmin's GitHub Stats](https://github-readme-stats.vercel.app/api?username=chongminedet&show_icons=true&theme=github_dark)
+![Chongmin's GitHub Stats](https://github-readme-stats.vercel.app/api?username=chongminedet&show_icons=true&theme=nord)
